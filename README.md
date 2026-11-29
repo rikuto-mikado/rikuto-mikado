@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Rikuto Mikado — Electrical × Construction Engineering · Hokkaido, Japan" />
+  <img width="100%" src="./assets/header.svg" alt="Rikuto Mikado — Electrical Certifications × Full-Stack Development" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hokkaido-Japan-58A6FF?style=flat-square&labelColor=161B22" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Electrical%20Engineering-58A6FF?style=flat-square&labelColor=161B22" alt="Focus" />
+  <img src="https://img.shields.io/badge/Hokkaido%20%E2%86%92%20Nagoya-2027-58A6FF?style=flat-square&labelColor=161B22" alt="Location" />
+  <img src="https://img.shields.io/badge/Studying-Denken%203%20%C2%B7%20IELTS%206.5%2B-58A6FF?style=flat-square&labelColor=161B22" alt="Studying" />
   <img src="https://komarev.com/ghpvc/?username=rikuto-mikado&style=flat-square&color=58A6FF&label=Profile+Views" alt="Profile views" />
 </p>
 
@@ -17,19 +17,30 @@ class Developer:
     def __init__(self):
         self.name = "Rikuto Mikado"
         self.pronouns = "He/Him"
-        self.location = "Hokkaido, Japan"
-        self.status = "Preparing for Electrical & Construction Engineering school"
-        self.strategy = "Securing a ticket to blue-collar trades as a hedge against AGI disruption"
-        self.academic_goals = [
-            "Earn Bachelor's & Master's degrees",
-            "Prepare for IELTS & achieve target score",
+        self.location = "Hokkaido, Japan  →  Chubu region (Nagoya area) from April 2027"
+        self.now = [
+            "Studying for certifications full-time at home",
+            "Full-stack development on the side (mostly AI / prompt-driven these days)",
+            "Reading a lot — books & research papers",
         ]
+        self.next_chapter = {
+            "April 2027": "Start at an online university",
+            "Life": "Move out and live on my own in the Chubu region",
+        }
+        self.certifications = [
+            "Denken 3 (Electrical Chief Engineer, 3rd class)",
+            "Electrician License (Denki Koji-shi)",
+            "CCNP (Cisco Certified Network Professional)",
+            "IELTS 6.5+",
+        ]
+        self.strategy = "Hands-on, licensed skills as a hedge against AGI disruption"
+        self.academic_goals = ["Bachelor's degree", "Master's degree"]
         self.dream = "Live in the countryside with a cat"
         self.hobbies = [
             "Gaming",
             "Walking & strolling",
             "Strength training (Workout)",
-            "Continuous learning (books & research papers)",
+            "Reading & continuous learning",
             "Exploring unfamiliar places",
             "Spending time in solitude",
         ]

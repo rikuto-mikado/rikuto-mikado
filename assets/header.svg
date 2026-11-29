@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rikuto Mikado — Hokkaido, Japan">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rikuto Mikado — Electrical Certifications × Full-Stack Development">
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#21262D"/>
@@ -62,12 +62,12 @@
 
     <!-- text -->
     <g transform="translate(72,0)">
-      <text class="mono" x="0" y="104" font-size="14" letter-spacing="3.5" fill="#58A6FF">ELECTRICAL × CONSTRUCTION ENGINEERING</text>
+      <text class="mono" x="0" y="104" font-size="14" letter-spacing="3.5" fill="#58A6FF">ELECTRICAL CERTIFICATIONS × FULL-STACK DEV</text>
       <text class="sans" x="-3" y="182" font-size="72" font-weight="700" letter-spacing="-2" fill="#E6EDF3">Rikuto Mikado</text>
-      <text class="sans" x="0" y="226" font-size="20" fill="#8B949E">Hokkaido, Japan  ·  Building a future-proof career with my own hands</text>
+      <text class="sans" x="0" y="226" font-size="20" fill="#8B949E">Hokkaido → Nagoya  ·  Online university from April 2027</text>
       <g>
         <circle class="blink" cx="6" cy="267" r="4.5" fill="#3FB950"/>
-        <text class="mono" x="22" y="272" font-size="13" letter-spacing="0.5" fill="#6E7681">currently: preparing for engineering school</text>
+        <text class="mono" x="22" y="272" font-size="13" letter-spacing="0.5" fill="#6E7681">currently: studying for Denken 3 &amp; IELTS 6.5+</text>
       </g>
     </g>
   </g>
