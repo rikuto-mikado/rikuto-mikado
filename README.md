@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hokkaido%20%E2%86%92%20Nagoya-2027-58A6FF?style=flat-square&labelColor=161B22" alt="Location" />
-  <img src="https://img.shields.io/badge/Studying-Denken%203%20%C2%B7%20IELTS%206.5%2B-58A6FF?style=flat-square&labelColor=161B22" alt="Studying" />
-  <img src="https://komarev.com/ghpvc/?username=rikuto-mikado&style=flat-square&color=58A6FF&label=Profile+Views" alt="Profile views" />
+  <img width="100%" src="./assets/info.svg" alt="Location: Hokkaido → Nagoya · Studying: Denken 3, CCNP, Electrician, IELTS 6.5+ · Next: Online university from April 2027" />
 </p>
 
 ---
