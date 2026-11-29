@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="./assets/info.svg" alt="Location: Hokkaido → Nagoya · Studying: Denken 3, CCNP, Electrician, IELTS 6.5+ · Next: Online university from April 2027" />
+  <img width="100%" src="./assets/info.svg" alt="Location: Hokkaido → Nagoya · Now: Certification prep (Electrical · Networking · English) · Next: Online university from April 2027" />
 </p>
 
 ---
