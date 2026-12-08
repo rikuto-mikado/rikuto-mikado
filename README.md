@@ -44,19 +44,16 @@ class Developer:
         ]
 ```
 
-<!-- ## 🛠️ &nbsp;Tech Stack
+## 🛠️ &nbsp;Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,jquery,react,sass,tailwind,nodejs,express,vite,python,flask,django,bootstrap,postgres,sqlite,wordpress,gcp,vercel,figma,postman,docker,git,github,vscode" /> -->
+<p align="center">
+  <img width="100%" src="./assets/tech-stack.svg" alt="Tech Stack — Frontend, Backend & Data, Infra & Tools" />
+</p>
 
 ## 📊 &nbsp;GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rikuto-mikado&show_icons=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&hide_border=true&border_radius=12&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikuto-mikado&layout=compact&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&hide_border=true&border_radius=12&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rikuto-mikado&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=8B949E&dates=6E7681&hide_border=true&border_radius=12" alt="GitHub Streak" />
+  <img width="100%" src="./assets/stats.svg" alt="GitHub Stats, Streak & Top Languages" />
 </p>
 
 ## 📜 &nbsp;Certificates
