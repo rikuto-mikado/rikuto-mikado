@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="GitHub Stats for rikuto-mikado: 1256 commits, 43 repositories, 5 day current streak, 81 day longest streak.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="GitHub Stats for rikuto-mikado: 1256 commits, 43 repositories, 0 day current streak, 81 day longest streak.">
   <defs>
     <linearGradient id="edge" x1="0" x2="1" y1="0" y2="0">
       <stop offset="0" stop-color="#58A6FF" stop-opacity="0"/>
@@ -23,7 +23,7 @@
     <rect x="0.5" y="0.5" width="440" height="263" rx="12" fill="url(#bg)" stroke="#30363D"/>
     <rect x="76" y="0" width="288" height="1" fill="url(#edge)"/>
     <text class="mono" x="24" y="34" font-size="11" letter-spacing="2" fill="#6E7681">GITHUB ACTIVITY</text>
-    <text class="mono" x="417" y="34" text-anchor="end" font-size="10" letter-spacing="0.8" fill="#484F58">UPDATED 2026-12-10</text>
+    <text class="mono" x="417" y="34" text-anchor="end" font-size="10" letter-spacing="0.8" fill="#484F58">UPDATED 2026-12-11</text>
     <g transform="translate(24,54)">
       <rect width="189" height="46" rx="8" fill="#0D1117" stroke="#21262D"/>
       <text class="mono" x="12" y="18" font-size="9.5" letter-spacing="1.4" fill="#6E7681">TOTAL COMMITS</text>
@@ -47,7 +47,7 @@
     <line x1="24" y1="168" x2="417" y2="168" stroke="#21262D" stroke-width="1"/>
     <g transform="translate(24,184)">
       <text class="mono" x="0" y="12" font-size="9.5" letter-spacing="1.2" fill="#6E7681">CURRENT STREAK</text>
-      <text class="sans" x="0" y="38" font-size="22" font-weight="700" fill="#58A6FF">5d</text>
+      <text class="sans" x="0" y="38" font-size="22" font-weight="700" fill="#58A6FF">0d</text>
     </g>
     <g transform="translate(158,184)">
       <text class="mono" x="0" y="12" font-size="9.5" letter-spacing="1.2" fill="#6E7681">LONGEST STREAK</text>
